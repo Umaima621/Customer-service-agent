@@ -26,7 +26,3 @@ n8n, Groq (openai/gpt-oss-20b), Data Tables, HTTP Request
 ## Screenshot
 ![Workflow](workflow.png)
 
-## Limitations
-- Depends on a course API that others may not be able to access
-- No user verification, so use sample data only
-- Answers can be wrong
